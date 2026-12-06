@@ -1,0 +1,282 @@
+[
+  {
+    "id": "GT-01",
+    "nombre": "Llavero QR de Spotify",
+    "categoria": "Llaveros",
+    "descripcion": "Para vincular una canción o playlist de Spotify.",
+    "imagen": "assets/catalog/01.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-02",
+    "nombre": "Llavero con nombre o fecha",
+    "categoria": "Llaveros",
+    "descripcion": "Figura con nombre, iniciales o fecha.",
+    "imagen": "assets/catalog/02.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-03",
+    "nombre": "Llavero personalizado",
+    "categoria": "Llaveros",
+    "descripcion": "Basado en una imagen, logo, dibujo o diseño.",
+    "imagen": "assets/catalog/03.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-04",
+    "nombre": "Llavero Pokémon iniciales",
+    "categoria": "Llaveros",
+    "descripcion": "Llavero con figuras de los Pokémon iniciales.",
+    "imagen": "assets/catalog/04.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-05",
+    "nombre": "Llavero 2D",
+    "categoria": "Llaveros",
+    "descripcion": "Modelos sencillos en dos dimensiones.",
+    "imagen": "assets/catalog/05.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-06",
+    "nombre": "Maceta de cactus",
+    "categoria": "Macetas",
+    "descripcion": "Modelo tamaño maceta Nº 8.",
+    "imagen": "assets/catalog/06.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-07",
+    "nombre": "Maceta Robert con libro",
+    "categoria": "Macetas",
+    "descripcion": "Maceta Robert en pose de lectura, Nº 8.",
+    "imagen": "assets/catalog/07.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-08",
+    "nombre": "Maceta Robert Mamá",
+    "categoria": "Macetas",
+    "descripcion": "Maceta Robert con pequeño acompañante, Nº 8.",
+    "imagen": "assets/catalog/08.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-09",
+    "nombre": "Maceta Robert sentado",
+    "categoria": "Macetas",
+    "descripcion": "Maceta Robert sentado, Nº 8.",
+    "imagen": "assets/catalog/09.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-10",
+    "nombre": "Maceta Robert cola articulada",
+    "categoria": "Macetas",
+    "descripcion": "Maceta Robert con cola articulada, Nº 8.",
+    "imagen": "assets/catalog/10.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-11",
+    "nombre": "Maceta con textura",
+    "categoria": "Macetas",
+    "descripcion": "Maceta con textura exterior, Nº 8.",
+    "imagen": "assets/catalog/11.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-12",
+    "nombre": "Molde para maceta",
+    "categoria": "Macetas",
+    "descripcion": "Molde para fabricación de macetas de cemento Nº 8.",
+    "imagen": "assets/catalog/12.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-13",
+    "nombre": "Maceta Bulbasaur",
+    "categoria": "Macetas",
+    "descripcion": "Maceta de aproximadamente 12 cm de ancho.",
+    "imagen": "assets/catalog/13.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-14",
+    "nombre": "Maceta espiralizada",
+    "categoria": "Macetas",
+    "descripcion": "Maceta Nº 8 de diseño espiralizado.",
+    "imagen": "assets/catalog/14.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-15",
+    "nombre": "Maceta low poly",
+    "categoria": "Macetas",
+    "descripcion": "Maceta Nº 10 de geometría poligonal.",
+    "imagen": "assets/catalog/15.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-16",
+    "nombre": "Porta sahumerio Darth Vader",
+    "categoria": "Accesorios",
+    "descripcion": "Porta sahumerio de aproximadamente 10 cm de alto.",
+    "imagen": "assets/catalog/16.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-17",
+    "nombre": "Fundas para iPhone",
+    "categoria": "Accesorios",
+    "descripcion": "Modelos para iPhone según versión y disponibilidad.",
+    "imagen": "assets/catalog/17.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-18",
+    "nombre": "Porta auriculares",
+    "categoria": "Accesorios",
+    "descripcion": "Soporte de escritorio para auriculares.",
+    "imagen": "assets/catalog/18.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-19",
+    "nombre": "Porta celular",
+    "categoria": "Accesorios",
+    "descripcion": "Base o soporte para teléfono.",
+    "imagen": "assets/catalog/19.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-20",
+    "nombre": "Porta celular con marca",
+    "categoria": "Accesorios",
+    "descripcion": "Soporte para teléfono con logo o marca personalizada.",
+    "imagen": "assets/catalog/20.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-21",
+    "nombre": "Smurf Cat",
+    "categoria": "Juegos y juguetes",
+    "descripcion": "Figura 3D no pintada.",
+    "imagen": "assets/catalog/21.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-22",
+    "nombre": "Máscara Sub-Zero",
+    "categoria": "Juegos y juguetes",
+    "descripcion": "Máscara de personaje de videojuego.",
+    "imagen": "assets/catalog/22.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-23",
+    "nombre": "Balance Tetris",
+    "categoria": "Juegos y juguetes",
+    "descripcion": "Juego de estrategia y equilibrio por equipos.",
+    "imagen": "assets/catalog/23.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-24",
+    "nombre": "Encendedor mariposa",
+    "categoria": "Juegos y juguetes",
+    "descripcion": "Artículo estilo mariposa del catálogo histórico.",
+    "imagen": "assets/catalog/24.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-25",
+    "nombre": "Lapicera mariposa",
+    "categoria": "Juegos y juguetes",
+    "descripcion": "Porta lapicera plegable estilo mariposa.",
+    "imagen": "assets/catalog/25.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-26",
+    "nombre": "Cortadores Pokémon",
+    "categoria": "Cortadores",
+    "descripcion": "Cortadores de masa con motivos de Pokémon.",
+    "imagen": "assets/catalog/26.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-27",
+    "nombre": "Cortadores navideños",
+    "categoria": "Cortadores",
+    "descripcion": "Cortadores de masa con motivos de Navidad.",
+    "imagen": "assets/catalog/27.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-28",
+    "nombre": "Cortadores Los Simpsons",
+    "categoria": "Cortadores",
+    "descripcion": "Cortadores de masa con motivos de Los Simpsons.",
+    "imagen": "assets/catalog/28.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-29",
+    "nombre": "Cortadores Star Wars",
+    "categoria": "Cortadores",
+    "descripcion": "Cortadores de masa con motivos de Star Wars.",
+    "imagen": "assets/catalog/29.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-30",
+    "nombre": "Cortadores tren y vagones",
+    "categoria": "Cortadores",
+    "descripcion": "Cortadores de masa con forma de tren y vagones.",
+    "imagen": "assets/catalog/30.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-31",
+    "nombre": "Tiburón articulado con anzuelo",
+    "categoria": "Articulados",
+    "descripcion": "Figura de tiburón articulado.",
+    "imagen": "assets/catalog/31.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-32",
+    "nombre": "Shen Long articulado",
+    "categoria": "Articulados",
+    "descripcion": "Dragón articulado con esfera en llavero.",
+    "imagen": "assets/catalog/32.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-33",
+    "nombre": "Camaleón articulado",
+    "categoria": "Articulados",
+    "descripcion": "Figura de camaleón articulado.",
+    "imagen": "assets/catalog/33.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-34",
+    "nombre": "Lagartija articulada",
+    "categoria": "Articulados",
+    "descripcion": "Figura de lagartija articulada.",
+    "imagen": "assets/catalog/34.webp",
+    "precio": 0
+  },
+  {
+    "id": "GT-35",
+    "nombre": "Cubo infinito",
+    "categoria": "Articulados",
+    "descripcion": "Juguete de movimientos continuos.",
+    "imagen": "assets/catalog/35.webp",
+    "precio": 0
+  }
+]

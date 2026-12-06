@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: gt3d-rosario
+    runtime: static
+    buildCommand: node construir.mjs
+    staticPublishPath: ./public
